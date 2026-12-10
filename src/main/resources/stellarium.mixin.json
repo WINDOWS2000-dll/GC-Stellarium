@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.windows2000.stellarium.mixin",
+  "plugin": "com.windows2000.stellarium.StellariumMixinConfigPlugin",
+  "compatibilityLevel": "JAVA_25",
+  "target": "@env(DEFAULT)",
+  "client": [],
+  "mixins": [],
+  "server": [],
+  "setSourceFile": true,
+  "minVersion": "0.8.7"
+}
